@@ -1,11 +1,9 @@
 # rbb Marketing prospect microsite
 
-Open index.html directly, or run node preview.cjs from this directory and browse to http://127.0.0.1:4177/rbbrandedmerch/.
+Edit build.mjs, site.css and site.js. Run node build.mjs to generate the four HTML pages, then node preview.cjs to review them at http://127.0.0.1:4177/.
 
-Edit the shared content in build.mjs, then run node build.mjs to generate all four static HTML pages. Solutions links to index.html#goals. Styles and interactive behavior live in site.css and site.js. No build or package installation is needed on the host. The tools directory is excluded from Git.
+The homepage and Idea Center share one list. Preserve idea IDs when changing display order. Rick’s 30-minute Calendly event is embedded on all four pages. The embed does not assign an affiliate.
 
-For GitHub Pages, serve the repository root with .nojekyll. Keep all links relative. Before deployment, confirm Pages eligibility and visibility, confirm Rick’s process for coordinating affiliate introductions, and verify the social preview URL against the final domain. There is no CNAME file yet.
+The gh-pages branch serves the root HTML, preview redirects, site.css, site.js, assets, .nojekyll and CNAME for rbbbrandedmerch.com. Keep tools and local testing files out of the published tree. Old preview URLs forward to the public pages.
 
-The embedded calendar is the existing rbb Marketing Zoho Bookings service for Rick. It does not automatically assign affiliates. Direct links such as index.html#goal-4 open the matching solution.
-
-The logo, favicon and Rick’s photo come from rbbmarketing.com. Product images are generated concepts. Both locally served font families include their licenses in assets.
+The logo, favicon and Rick’s photo come from rbbmarketing.com. Product and trade show images are generated concepts. Both local font families include their licenses.

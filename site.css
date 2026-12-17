@@ -179,7 +179,7 @@ summary:hover{color:var(--red)}
 .book-bar{padding:6px 24px;background:#eff5f6;font-size:15px}
 .calendar-link{color:var(--red);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .frame{position:relative}
-.frame iframe{display:block;width:100%;border:0;height:600px;background:#f7f8fc}
+.frame iframe{display:block;width:100%;border:0;height:740px;background:#fff}
 .loading{position:absolute;z-index:1;inset:0;background:#f7f8fc;text-align:center;padding-top:80px;pointer-events:none}
 .loading:before{content:'';display:block;margin:0 auto 18px;width:26px;height:26px;border:3px solid #dfc9ce;border-top-color:var(--red);border-radius:50%;animation:spin 1s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -207,7 +207,7 @@ summary:hover{color:var(--red)}
  .actions{gap:12px}.actions .btn{font-size:15px;min-height:48px;padding:12px 16px}
  .actions .link{font-size:15px}
  .library .wrap{grid-template-columns:53% 44%;gap:3%}
- .frame iframe{height:850px}
+ .frame iframe{height:900px}
 }
 @media(max-width:880px){
  .bar{gap:8px}.bar .btn{margin-left:auto;min-height:44px;padding:10px 16px;font-size:15px}
